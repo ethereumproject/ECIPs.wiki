@@ -26,3 +26,35 @@ This refers to the [ECIP-1010 extension](https://github.com/ethereumproject/ECIP
 
 | Company | Service | 5M | 6M | Later |
 |---------|---------|----|----|-------|
+
+## Uncle and Difficulty Calculation
+
+* ECIP-1029: https://github.com/ethereumproject/ECIPs/pull/71
+* EIP-100: https://github.com/ethereum/EIPs/issues/100
+
+**Please create a PR/Issue for EIP-100 as a new ECIP if you preference for EIP-100 is Preferred.**
+
+### Developers and Users
+
+| Developer/User | ECIP-1029 | EIP-100 |
+|----------------|-----------|---------|
+| Wei Tang @sorpaas | Acceptable | Acceptable |
+
+### Businesses
+
+| Company | Service | ECIP-1029 | EIP-100 |
+|---------|---------|-----------|---------|
+
+## Pre-compiled Contracts
+
+* ECIP-1025: https://github.com/ethereumproject/ECIPs/pull/66
+* ECIP-1026: https://github.com/ethereumproject/ECIPs/pull/67
+
+| Developer/User | ECIP-1025 | ECIP-1026 |
+|----------------|-----------|-----------|
+| Wei Tang @sorpaas | [Evaluating](https://github.com/ethereumproject/ECIPs/pull/66#issuecomment-326177865) | Acceptable |
+
+### Businesses
+
+| Company | Service | ECIP-1025 | ECIP-1026 |
+|---------|---------|-----------|-----------|
