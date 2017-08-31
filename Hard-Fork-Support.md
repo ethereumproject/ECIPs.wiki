@@ -20,7 +20,7 @@ This refers to the [ECIP-1010 extension](https://github.com/ethereumproject/ECIP
 
 | Developer/User | 5M | 6M | Later |
 |-----------|----|----|-------|
-| Wei Tang @sorpaas | Preferred | | |
+| Wei Tang @sorpaas | Prefer | | |
 
 ### Businesses
 
@@ -32,7 +32,7 @@ This refers to the [ECIP-1010 extension](https://github.com/ethereumproject/ECIP
 * ECIP-1029: https://github.com/ethereumproject/ECIPs/pull/71
 * EIP-100: https://github.com/ethereum/EIPs/issues/100
 
-**Please create a PR/Issue for EIP-100 as a new ECIP if you preference for EIP-100 is Preferred.**
+**Please create a PR/Issue for EIP-100 as a new ECIP if you preference for EIP-100 is Prefer.**
 
 ### Developers and Users
 
