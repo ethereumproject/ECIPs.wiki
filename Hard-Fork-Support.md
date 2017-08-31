@@ -50,6 +50,8 @@ This refers to the [ECIP-1010 extension](https://github.com/ethereumproject/ECIP
 * ECIP-1025: https://github.com/ethereumproject/ECIPs/pull/66
 * ECIP-1026: https://github.com/ethereumproject/ECIPs/pull/67
 
+### Developers and Users
+
 | Developer/User | ECIP-1025 | ECIP-1026 |
 |----------------|-----------|-----------|
 | Wei Tang @sorpaas | [Evaluating](https://github.com/ethereumproject/ECIPs/pull/66#issuecomment-326177865) | Acceptable |
