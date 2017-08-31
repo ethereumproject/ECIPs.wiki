@@ -18,9 +18,17 @@ This refers to the [ECIP-1010 extension](https://github.com/ethereumproject/ECIP
 
 ### Developers and Users
 
-| Developer/User | 5M | 6M | Later |
+| Developer/User | General | 5M | 6M | Later |
 |-----------|----|----|-------|
-| Wei Tang @sorpaas | Prefer | | |
+| Wei Tang @sorpaas | Prefer | Prefer | | |
+| Elaine Ou @elaineo | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315139343) | | | |
+| Igor Artamonov @splix | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315179430) | | | |
+| @drd34d | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315212920) | | | |
+| @OmniEdge | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315224966) | | | |
+| @dollebrekel | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315376772) | | | |
+| @carlox757 | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315601679) | | | |
+| @TheCrowbill | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315940502) | | | |
+| @Dexaran | [No](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-320452312) | | | |
 
 ### Businesses
 
