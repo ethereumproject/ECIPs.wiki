@@ -8,7 +8,7 @@ Please indicate your support for various proposed hard fork.
 * Acceptable: It is a workable solution
 * Prefer: It is what he would choose if it was only up to him and no outside influences 
 
-## Difficulty Diffusion
+## Difficulty Bomb Diffusion
 
 This refers to the [ECIP-1010 extension](https://github.com/ethereumproject/ECIPs/issues/63).
 
