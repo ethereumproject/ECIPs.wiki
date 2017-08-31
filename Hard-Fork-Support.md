@@ -19,7 +19,7 @@ This refers to the [ECIP-1010 extension](https://github.com/ethereumproject/ECIP
 ### Developers and Users
 
 | Developer/User | General | 5M | 6M | Later |
-|-----------|----|----|-------|
+|----------------|---------|----|----|-------|
 | Wei Tang @sorpaas | Prefer | Prefer | | |
 | Elaine Ou @elaineo | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315139343) | | | |
 | Igor Artamonov @splix | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315179430) | | | |
