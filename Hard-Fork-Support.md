@@ -29,7 +29,7 @@ This refers to the [ECIP-1010 extension](https://github.com/ethereumproject/ECIP
 
 ## Uncle and Difficulty Calculation
 
-* ECIP-1029: https://github.com/ethereumproject/ECIPs/pull/71
+* ECIP-1029 (soft fork): https://github.com/ethereumproject/ECIPs/pull/71
 * EIP-100: https://github.com/ethereum/EIPs/issues/100
 
 **Please create a PR/Issue for EIP-100 as a new ECIP if you preference for EIP-100 is Prefer.**
