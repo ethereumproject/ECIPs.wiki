@@ -29,7 +29,7 @@ This refers to the [ECIP-1010 extension](https://github.com/ethereumproject/ECIP
 | @carlox757 | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315601679) | | | |
 | @TheCrowbill | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315940502) | | | |
 | @Dexaran | [No](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-320452312) | | | |
-
+| Cody Burns @realcodywburns | Prefer| | | |
 ### Businesses
 
 | Company | Service | 5M | 6M | Later |
@@ -47,6 +47,7 @@ This refers to the [ECIP-1010 extension](https://github.com/ethereumproject/ECIP
 | Developer/User | ECIP-1029 | EIP-100 |
 |----------------|-----------|---------|
 | Wei Tang @sorpaas | Acceptable | Acceptable |
+| Cody Burns @realcodywburns | Acceptable| Acceptable |
 
 ### Businesses
 
@@ -63,6 +64,7 @@ This refers to the [ECIP-1010 extension](https://github.com/ethereumproject/ECIP
 | Developer/User | ECIP-1025 | ECIP-1026 |
 |----------------|-----------|-----------|
 | Wei Tang @sorpaas | [Evaluating](https://github.com/ethereumproject/ECIPs/pull/66#issuecomment-326177865) | Acceptable |
+| Cody Burns | Evaluating | Evaluating |
 
 ### Businesses
 
