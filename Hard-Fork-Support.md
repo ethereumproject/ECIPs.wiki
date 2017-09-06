@@ -10,30 +10,30 @@ Please indicate your support for various proposed hard fork.
 
 ## Difficulty Bomb Diffusion
 
-This refers to the [ECIP-1010 extension](https://github.com/ethereumproject/ECIPs/issues/63).
+This refers to the [ECIP-1010 extension](https://github.com/ethereumproject/ECIPs/issues/63) and [ECIP-1036](https://github.com/ethereumproject/ECIPs/pull/80).
 
+* General: General support for difficulty bomb diffusion.
 * 5M: ECIP-1010 extension that hard fork at block number 5M.
-* 6M: ECIP-1010 extension that hard fork at block number 6M.
-* Later: ECIP-1010 extension that hard fork at a later block number.
+* Fallback: ECIP-1036. In case extension of ECIP-1010 fails, hard fork at 5452163 to completely remove the bomb. If the extension proposal passes, then ECIP-1036 has no effect in accept stage.
 
 ### Developers and Users
 
-| Developer/User | General | 5M | 6M | Later |
-|----------------|---------|----|----|-------|
-| Wei Tang @sorpaas | Prefer | Prefer | | |
-| Elaine Ou @elaineo | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315139343) | | | |
-| Igor Artamonov @splix | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315179430) | | | |
-| @drd34d | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315212920) | | | |
-| @OmniEdge | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315224966) | | | |
-| @dollebrekel | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315376772) | | | |
+| Developer/User | General | 5M | Fallback |
+|----------------|---------|----|----------|
+| Wei Tang @sorpaas | Prefer | Prefer | Prefer |
+| Elaine Ou @elaineo | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315139343) | | |
+| Igor Artamonov @splix | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315179430) | [No](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-327293062) | |
+| @drd34d | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315212920) | | |
+| @OmniEdge | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315224966) | | |
+| @dollebrekel | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315376772) | | |
 | @carlox757 | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315601679) | | | |
-| @TheCrowbill | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315940502) | | | |
-| @Dexaran | [No](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-320452312) | | | |
-| Cody Burns @realcodywburns | Prefer| | | |
+| @TheCrowbill | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315940502) | | |
+| @Dexaran | [No](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-320452312) | | |
+| Cody Burns @realcodywburns | Prefer | | |
 ### Businesses
 
-| Company | Service | 5M | 6M | Later |
-|---------|---------|----|----|-------|
+| Company | Service | General | 5M | Fallback |
+|---------|---------|---------|----|----------|
 
 ## Uncle and Difficulty Calculation
 
