@@ -30,6 +30,7 @@ This refers to the [ECIP-1010 extension](https://github.com/ethereumproject/ECIP
 | @TheCrowbill | [Prefer](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-315940502) | | |
 | @Dexaran | [No](https://github.com/ethereumproject/ECIPs/issues/63#issuecomment-320452312) | | |
 | Cody Burns @realcodywburns | Prefer | | |
+| Anthony @pyskell | Prefer | | |
 ### Businesses
 
 | Company | Service | General | 5M | Fallback |
